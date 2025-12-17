@@ -1,8 +1,5 @@
 import { registerRootComponent } from 'expo';
+import { createRouter } from 'expo-router';
 
-import App from './App';
-
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+// This is where Expo Router will handle the routing from your `app` folder
+registerRootComponent(createRouter());
